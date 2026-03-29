@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Job Recommender — Find Your Perfect Match</title>
+  <meta name="description" content="ML-powered job recommendation system matching your skills to the best fitting roles."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+  <!-- Floating orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="page-wrapper">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <span class="nav-brand">⚡ JobMatch AI</span>
+      <span class="nav-badge">● ML-Powered</span>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        TF-IDF + Cosine Similarity Engine
+      </div>
+      <h1>
+        Your Next Role,<br/>
+        <span class="gradient-word">AI-Recommended</span>
+      </h1>
+      <p>Enter your skills below and our ML engine will surface the top matching jobs — with a skill gap breakdown.</p>
+    </div>
+
+    <!-- Form Card -->
+    <div class="glass-card">
+      <form id="profileForm" autocomplete="off" novalidate>
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <div class="input-wrapper">
+              <span class="input-icon">👤</span>
+              <input type="text" id="name" required placeholder="John Doe"/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <div class="input-wrapper">
+              <span class="input-icon">✉️</span>
+              <input type="email" id="email" required placeholder="john@example.com"/>
+            </div>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="skills">Your Skills</label>
+            <div class="input-wrapper">
+              <span class="input-icon">✨</span>
+              <input type="text" id="skills" required placeholder="Python, Machine Learning, SQL, React …"/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="experience">Years of Experience</label>
+            <div class="input-wrapper">
+              <span class="input-icon">📅</span>
+              <input type="number" id="experience" required min="0" max="40" placeholder="2"/>
+            </div>
+          </div>
+
+          <div class="form-group" style="display:flex;align-items:flex-end;">
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-shimmer"></span>
+              <span class="btn-text">🔍 Find Matching Jobs</span>
+            </button>
+          </div>
+
+        </div>
+      </form>
+
+      <!-- Loader -->
+      <div class="loader-wrap" id="loader">
+        <div class="loader-ring"></div>
+        <span class="loader-text">Analyzing skills…</span>
+      </div>
+    </div>
+
+  </div><!-- /page-wrapper -->
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

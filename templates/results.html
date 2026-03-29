@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Job Matches — AI Job Recommender</title>
+  <meta name="description" content="ML-powered job recommendations tailored to your skillset."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+  <!-- Floating orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="page-wrapper">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <span class="nav-brand">⚡ JobMatch AI</span>
+      <span class="nav-badge">● Results</span>
+    </nav>
+
+    <a href="/" class="back-link">← Back to Profile</a>
+
+    <!-- Header -->
+    <div class="results-header">
+      <h1>Your Top Job <span class="gradient-word">Matches 🚀</span></h1>
+      <p>Ranked by similarity score — personalized just for you.</p>
+    </div>
+
+    <!-- Stats bar populated by JS -->
+    <div class="stats-bar" id="statsBar"></div>
+
+    <!-- Loader shown while fetching -->
+    <div class="loader-wrap active" id="loader">
+      <div class="loader-ring"></div>
+      <span class="loader-text">Loading recommendations…</span>
+    </div>
+
+    <!-- Job cards injected here -->
+    <div class="results-grid" id="resultsContainer"></div>
+
+  </div><!-- /page-wrapper -->
+
+  <script src="/static/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const userId = urlParams.get('user_id');
+      if (userId) {
+        fetchRecommendations(userId);
+      } else {
+        document.getElementById('loader').classList.remove('active');
+        document.getElementById('resultsContainer').innerHTML =
+          `<div class="empty-state">
+             <div class="icon">🔍</div>
+             <h3>No User Found</h3>
+             <p>Please go back and submit your profile first.</p>
+           </div>`;
+      }
+    });
+  </script>
+</body>
+</html>

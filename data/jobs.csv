@@ -1,0 +1,11 @@
+id,job_title,skills_required,description,experience_required
+1,Data Scientist,"Python, Machine Learning, SQL, Pandas, NumPy","Analyze data and build ML models",2
+2,Web Developer,"HTML, CSS, JavaScript, React, Node.js","Build modern web applications",1
+3,ML Engineer,"Python, TensorFlow, PyTorch, Docker, Kubernetes","Deploy scalable ML models",3
+4,Data Analyst,"SQL, Excel, Tableau, Python, Data Visualization","Create reports and dashboards",1
+5,Backend Engineer,"Python, FastAPI, PostgreSQL, Docker, Redis","Build robust backend APIs",2
+6,Frontend Engineer,"JavaScript, React, CSS, HTML, Redux","Create beautiful user interfaces",2
+7,DevOps Engineer,"AWS, Docker, Kubernetes, CI/CD, Linux","Manage infrastructure and deployments",3
+8,Full Stack Engineer,"Python, JavaScript, React, FastAPI, SQL","End-to-end application development",3
+9,NLP Engineer,"Python, Transformers, PyTorch, NLTK, Spacy","Build Natural Language Processing models",2
+10,Software Engineer,"Java, Spring Boot, SQL, REST APIs, Git","General backend engineering",1
